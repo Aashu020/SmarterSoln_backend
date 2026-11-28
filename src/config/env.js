@@ -1,0 +1,14 @@
+import 'dotenv/config';
+
+const required = ['DATABASE_URL'];
+for (const key of required) {
+  if (!process.env[key]) throw new Error(`Missing required env var: ${key}`);
+}
+
+export const env = {
+  port: Number(process.env.PORT) || 5000,
+  nodeEnv: process.env.NODE_ENV || 'development',
+  corsOrigin: process.env.CORS_ORIGIN || 'http://localhost:5173',
+  databaseUrl: process.env.DATABASE_URL,
+  JWT_SECRET: process.env.JWT_SECRET,
+};
