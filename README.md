@@ -226,7 +226,7 @@ The following administrator account is provided for application access.
 | Field | Details |
 |---|---|
 | Email | asif@gmail.com |
-| Password | Provided separately |
+| Password | Asif1222 |
 
 Keep administrator credentials confidential. Do not store active passwords in the public repository.
 
