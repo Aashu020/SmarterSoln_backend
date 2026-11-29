@@ -132,7 +132,7 @@ Replace the database URL and JWT secret with your actual configuration.
 ### Step 4: Start the Backend Server
 
 ```bash
-npm run start
+npm run dev
 ```
 
 The backend API will be available at:
